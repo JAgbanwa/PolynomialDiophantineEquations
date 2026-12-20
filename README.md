@@ -1,3 +1,15 @@
+## 📢 New paper: *On the polynomial values represented by binary quadratic forms*
+
+My joint paper with Dr. Bogdan Grechuk, **"On the polynomial values represented by binary quadratic forms"** (B. Grechuk and J. Agbanwa), has been published in the *International Journal of Number Theory* (World Scientific).
+
+- 📄 **Paper:** [doi.org/10.1142/S1793042126501460](https://doi.org/10.1142/S1793042126501460) ([PDF](https://www.worldscientific.com/doi/pdf/10.1142/S1793042126501460))
+- 🗂️ **Proof snapshot:** [`sumsquares_revision` @ `85b3903`](https://github.com/JAgbanwa/PolynomialDiophantineEquations/tree/85b3903f4af4424be7939ff9eaee3b6c0dd2c7ab/sumsquares_revision), the complete Lean 4 project at a fixed commit
+- 🧾 **Proof file:** [`RequestProject/Main.lean`](https://github.com/JAgbanwa/PolynomialDiophantineEquations/blob/85b3903f4af4424be7939ff9eaee3b6c0dd2c7ab/sumsquares_revision/RequestProject/Main.lean), the full formalisation in a single file
+
+The Lean development (Lean 4.35.0, Mathlib v4.35.0) proves the paper's 42 main statements with no `sorry` and no axioms beyond `propext`, `Quot.sound` and `Classical.choice`. The statements are checked against an independent restatement (`Challenge.lean`) using the official comparator. Among them: Corollary 3.1 (the equation $y^2 + x^3 y + z^2 + 1 = 0$ has infinitely many integer solutions), Corollary 3.2, and Propositions 2.1–2.2 and 4.1–4.3 along with Algorithms 2.1 and 4.1. See the snapshot's README for the full verification report.
+
+---
+
  Migrating to this repo because this [repository](https://github.com/JAgbanwa/miscellaneousmathproblems/tree/main) is very crowded and messy with many files and folders. This repo aims to store/contain 
 attempts (solutions at best) to this catalogue of open polynomial diophantine problems from Version 7 of this [paper](https://arxiv.org/pdf/2404.08518). Every folder contains a (potential) solution to an open problem from the aforementioned paper. Efforts to verify the correctness of this paper include Lean formalisations with no ``sorry``'s (with Aristotle) found in every folder and I will soon include in each folder links leading to three different windows of ChatGPT 5.5 Pro where I stress-test the correctness of these results as an extra layer of verification.
 
