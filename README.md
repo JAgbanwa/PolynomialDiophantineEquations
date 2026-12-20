@@ -1,4 +1,4 @@
-## 📢 New paper: *On the polynomial values represented by binary quadratic forms*
+## 📢 New paper: *On the polynomial values represented by binary quadratic forms* 
 
 My joint paper with Dr. Bogdan Grechuk, **"On the polynomial values represented by binary quadratic forms"** (B. Grechuk and J. Agbanwa), has been published in the *International Journal of Number Theory* (World Scientific) and is now available online.
 
