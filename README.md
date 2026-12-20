@@ -1,6 +1,6 @@
 ## 📢 New paper: *On the polynomial values represented by binary quadratic forms*
 
-My joint paper with Dr. Bogdan Grechuk, **"On the polynomial values represented by binary quadratic forms"** (B. Grechuk and J. Agbanwa), has been published in the *International Journal of Number Theory* (World Scientific).
+My joint paper with Dr. Bogdan Grechuk, **"On the polynomial values represented by binary quadratic forms"** (B. Grechuk and J. Agbanwa), has been published in the *International Journal of Number Theory* (World Scientific) and is now available online.
 
 - 📄 **Paper:** [doi.org/10.1142/S1793042126501460](https://doi.org/10.1142/S1793042126501460) ([PDF](https://www.worldscientific.com/doi/pdf/10.1142/S1793042126501460))
 - 🗂️ **Proof snapshot:** [`sumsquares_revision` @ `85b3903`](https://github.com/JAgbanwa/PolynomialDiophantineEquations/tree/85b3903f4af4424be7939ff9eaee3b6c0dd2c7ab/sumsquares_revision), the complete Lean 4 project at a fixed commit
